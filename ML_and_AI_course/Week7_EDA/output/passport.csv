@@ -1,0 +1,23 @@
+,dtype,missing,missing_%,unique,example
+county,float64,426880,100.0,0,
+size,str,306361,71.8,4,full-size
+cylinders,str,177678,41.6,8,8 cylinders
+condition,str,174104,40.8,6,good
+VIN,str,161042,37.7,118264,3GTP1VEC4EG551563
+drive,str,130567,30.6,3,rwd
+paint_color,str,130203,30.5,12,white
+type,str,92858,21.8,13,pickup
+manufacturer,str,17646,4.1,42,gmc
+title_status,str,8242,1.9,6,clean
+long,float64,6549,1.5,53772,-85.48
+lat,float64,6549,1.5,53181,32.59
+model,str,5277,1.2,29667,sierra 1500 crew cab slt
+odometer,float64,4400,1.0,104870,57923.0
+fuel,str,3013,0.7,5,gas
+transmission,str,2556,0.6,3,other
+year,float64,1205,0.3,114,2014.0
+id,int64,0,0.0,426880,7222695916
+price,int64,0,0.0,15655,6000
+region,str,0,0.0,404,prescott
+state,str,0,0.0,51,az
+posting_date,str,68,0.0,381536,2021-05-04T12:31:18-0500

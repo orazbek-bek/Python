@@ -1,0 +1,8 @@
+,min,max,ауытқу_%
+rows,248946.0,426880.0,71.47
+median_price,11800.0,15950.0,35.17
+mean_price,15918.65,75199.03,372.4
+spearman_price_odometer,-0.61,-0.46,32.69
+young_median,25506.5,28888.0,13.26
+old_median,7495.0,7995.0,6.67
+old_to_young_%,27.68,29.38,6.17

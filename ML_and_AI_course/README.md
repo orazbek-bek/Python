@@ -10,6 +10,7 @@ ending with a full data-analysis midterm project.
 | [`Week3_Numpy`](Week3_Numpy) | NumPy | 20 tasks on creating arrays, indexing, `where`, statistics (mean, max, sum), random numbers and linear algebra (`linalg`), plus LeetCode #289 Game of Life |
 | [`Week4_EDA`](Week4_EDA) | Exploratory data analysis | [Notebook](Week4_EDA/Bek_Orazbek_34_EDA.ipynb) on the UCI *Student Performance* dataset: data cleaning, pivot table of study time and absences against grades |
 | [`Week5_Pandas`](Week5_Pandas) | Missing data with pandas | [EDA part 2](Week5_Pandas/Bek_Orazbek_34_EDA2.ipynb): treating zero grades as missing, finding that the 38 students without a final grade already had much lower first-period grades, and filling G2 gaps with group medians |
+| [`Week7_EDA`](Week7_EDA) | EDA methodology | [Used cars notebook](Week7_EDA/Bek_Orazbek_34_EDA4.ipynb): 15 tasks on 426 880 Craigslist listings: cleaning with logical rules and VIN de-duplication, robust statistics, Pearson vs Spearman, three outlier methods, hypothesis checks and a sensitivity analysis |
 | [`Midterm`](Midterm) | Midterm project | [Netflix catalogue analysis](Midterm/Netflix_midterm_full.ipynb): cleaning, filtering, grouping, NumPy statistics and four charts saved in `figures/` |
 
 The Week 4–5 analysis later became my machine-learning project
